@@ -4,7 +4,7 @@ This repository contains the simulation code and input data for the following ma
 
 > Lee, S., & Kim, T. *Can Newlyweds in Korea Buy an Apartment with a Mortgage? A Simulation Based on Historical Data for Seoul and Six Metropolitan Cities.* Submitted to *Sustainability* (MDPI).
 
-- Archived version (Zenodo): [DOI]
+- Archived version (Zenodo): https://doi.org/10.5281/zenodo.25064585 (v1.0.0; all versions: https://doi.org/10.5281/zenodo.25064584)
 - Authors: Sunwoo Lee (ORCID: 0009-0009-4423-8962) and Taekyung Kim (ORCID: 0000-0001-5089-2914), Department of Big Data Analytics, School of Management, Kyung Hee University, Seoul, Republic of Korea
 - Contact: Sunwoo Lee (isun01@khu.ac.kr), for questions about the code and data
 
@@ -209,4 +209,4 @@ The notebook was run in Google Colaboratory with Python 3.13.18, pandas 2.2.3 an
 
 ## Citation
 
-If you use this code or data, please cite the article above and the archived version of this repository: [DOI].
+If you use this code or data, please cite the article above and the archived version of this repository: Lee, S., & Kim, T. (2026). *Simulation code and input data for "Can Newlyweds in Korea Buy an Apartment with a Mortgage?"* (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25064585
